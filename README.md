@@ -15,7 +15,7 @@ This repository documents my journey into cybersecurity through practical, hands
 
 | Component | Technology |
 |---|---|
-| Host machine | MacBook Pro (Apple M1) |
+| Host machine | MacBook Pro |
 | Virtualisation | UTM |
 | Operating system | Ubuntu Server ARM64 |
 | Security testing | Kali Linux ARM64 |
