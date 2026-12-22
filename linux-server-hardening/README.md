@@ -1,55 +1,77 @@
 # Linux Server Hardening
 
 ## Project Overview
-This project explores the process of securing an Ubuntu Server environment through basic Linux security configurations and defensive controls.
 
-## Environment
-- Operating System: Ubuntu Server 26.04.1 LTS
-- Virtualisation: UTM
-- Host Machine: MacBook Pro (Intel)
-- RAM allocated: 2GB
+This project demonstrates the implementation and validation of security controls within a virtualised Ubuntu Server environment to reduce security risks and strengthen system access.
 
-## Security Implementations
+## Objectives
 
-### 1. System Updates
-Updated the Ubuntu operating system using APT to install available software updates.
+- Reduce the server's attack surface.
+- Secure remote access and authentication.
+- Implement network access controls.
+- Develop practical Linux security administration skills.
+- Document security configurations and validation results.
 
-### 2. Firewall Configuration
-Configured UFW (Uncomplicated Firewall).
+## Technologies Used
 
-- Default incoming traffic: Denied
-- Default outgoing traffic: Allowed
-- Firewall status: Active
+- Ubuntu Server
+- UTM
+- Linux CLI
+- UFW
+- Fail2ban
+- OpenSSH
+- Ed25519 SSH keys
+- GitHub
 
-### 3. SSH Protection
-Installed and configured Fail2ban to monitor SSH authentication failures.
+## Security Controls Implemented
 
-Configuration:
-- Maximum failed attempts: 5
-- Detection period: 10 minutes
-- Ban duration: 10 minutes
+| Security Control | Status |
+|---|---|
+| System updates | Completed |
+| Firewall configuration | Completed |
+| Restricted SSH network access | Completed |
+| Fail2ban configuration | Completed |
+| Direct root SSH login disabled | Completed |
+| SSH key-based authentication | Completed |
+| SSH key rotation and revocation | Completed |
+| Password-based SSH authentication disabled | Completed |
+| Authentication security testing | Completed |
+| Temporary shared directory removal | Completed |
 
-## Verification
-Used the following commands to verify the security configurations:
+## Security Validation
 
-```bash
-sudo ufw status verbose
-sudo fail2ban-client status
-sudo fail2ban-client status sshd
-```
+- Verified active firewall policies.
+- Confirmed Fail2ban service and SSH jail status.
+- Validated SSH configuration syntax.
+- Successfully authenticated using an authorised SSH key.
+- Verified access following SSH key rotation.
+- Confirmed rejection of password-based SSH authentication.
 
-## Learning Outcomes
-- Gained experience using Linux terminal commands.
-- Learned how to configure a basic firewall.
-- Explored SSH security and authentication protection.
-- Learned how Fail2ban helps protect against repeated failed login attempts.
-- Practised verifying security configurations.
+## Evidence and Documentation
 
-## Future Improvements
-- Configure SSH key-based authentication.
-- Review Linux user permissions.
-- Explore system log monitoring.
-- Investigate firewall rules in greater detail.
+- [UFW Firewall Configuration](evidence/ufw-status.md)
+- [Fail2ban Configuration](evidence/fail2ban-sshd-config.md)
+- [Fail2ban Service Verification](evidence/fail2ban-status.md)
+- [SSH Server Hardening](evidence/ssh-hardening.md)
+- [SSH Key Authentication](evidence/ssh-key-authentication.md)
 
-## Project Status
-Initial hardening configuration completed. Further testing and improvements are ongoing.
+## Skills Developed
+
+- Linux system administration
+- Network security
+- Access control
+- Secure authentication
+- Credential management
+- Security configuration and validation
+- Technical troubleshooting
+- Technical documentation
+
+## Limitations
+
+This project represents an introductory security hardening exercise within a controlled home lab environment. It does not constitute a comprehensive security audit. Fail2ban configuration and service status were verified, but actual IP banning behaviour was not tested.
+
+## Conclusion
+
+Successfully implemented and validated multiple security controls to strengthen a virtual Linux server, reduce exposure to unauthorised access and establish a secure foundation for future cybersecurity projects.
+
+**Project Status: Completed**
