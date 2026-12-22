@@ -1,48 +1,75 @@
-# cybersecurity-home-lab
+# Cybersecurity Home Lab & Technical Portfolio
 
 ## Overview
-This repository documents my journey into cybersecurity through practical, hands-on projects. I am using a personal Apple Silicon MacBook to build a virtualised lab environment and explore key cybersecurity concepts.
 
-## Objectives
-- Develop practical Linux administration and security skills.
-- Understand networking and network traffic analysis.
-- Explore vulnerability assessment in controlled environments.
-- Build introductory Python security automation tools.
-- Learn security monitoring and incident response.
-- Explore cloud security architecture.
+A personal cybersecurity portfolio designed to develop practical skills in security engineering, infrastructure security, threat detection, security automation and security architecture through hands-on technical projects.
 
 ## Lab Environment
 
 | Component | Technology |
 |---|---|
-| Host machine | MacBook Pro |
+| Host machine | Intel MacBook Pro |
+| Host operating system | macOS |
 | Virtualisation | UTM |
-| Operating system | Ubuntu Server ARM64 |
-| Security testing | Kali Linux ARM64 |
-| Network analysis | Wireshark |
-| Containerisation | Docker |
-| Practice application | OWASP Juice Shop |
+| Virtual server | Ubuntu Server |
+| Architecture | x86-64 |
+| Networking | Shared virtual network |
+| Programming language | Python |
+| Version control | Git and GitHub |
 
-## Projects
+## Lab Architecture
 
-Projects will be added as I complete them.
+```text
+Intel MacBook Pro (macOS)
+         |
+         | SSH Key Authentication
+         |
+    UTM Virtualisation
+         |
+    Ubuntu Server
+         |
+    Security Controls
+    |-- UFW Firewall
+    |-- Fail2ban
+    |-- OpenSSH Hardening
+    |-- Restricted Network Access
+```
 
-1. Cybersecurity Home Lab Setup
-2. Linux Server Hardening
-3. Python Security Log Analyser
-4. Network Traffic Analysis
-5. Phishing Email Detection
-6. Incident Response Investigation
-7. Web Application Security Assessment
-8. Cloud Security Architecture
+## Project Portfolio
 
-## Learning Approach
+| Project | Status |
+|---|---|
+| Cybersecurity Home Lab | Completed |
+| [Linux Server Hardening](linux-server-hardening/) | Completed |
+| Python Security Log Analyser | Planned |
+| Network Traffic Analysis | Planned |
+| Phishing Email Detection Tool | Planned |
+| Cybersecurity Incident Response Investigation | Planned |
+| Web Application Security Assessment | Planned |
+| Cloud Security Architecture | Planned |
 
-All testing will take place within my own lab environment or on systems where I have explicit permission.
+## Technical Skills Developed
 
-This is an independent learning portfolio documenting my development and practical experiments in cybersecurity.
+- Linux system administration
+- Virtualisation and infrastructure configuration
+- Network security
+- Firewall management
+- Identity and access control
+- SSH key management
+- Security configuration and validation
+- Technical troubleshooting
+- Technical documentation
 
-## Progress
+## Future Development
 
-**Status:** Initial setup completed.  
-**Next milestone:** Build and configure the virtual lab environment.
+This portfolio will expand to include Python-based security automation, network traffic investigation, threat detection, incident response, vulnerability assessment and security architecture.
+
+## Ethics and Responsible Use
+
+All security activities are conducted within controlled, authorised environments for educational and professional development purposes.
+
+## Author
+
+Rachel Nicole Oladunjoye
+
+Technology Degree Apprentice | Aspiring Security Architect
